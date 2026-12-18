@@ -401,6 +401,7 @@ The below table summarizes representative works with corresponding optimization 
 #### Tool and Knowledge Integration
 | Time | Paper Title | Role | Venue | Code |
 | :---- | :----------- | :---- | :---- | :---- |
+| 2026.10 | [Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents](https://arxiv.org/abs/2610.01892) | Multi‑Tool; Multi‑Modal; Search Efficiency | *ICLR 2027* | [Unofficial code](https://github.com/zfy0314/ssr-unofficial) |
 | 2026.7 | [SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration](https://arxiv.org/abs/2607.15257) | Multi-Tool; Search-State Middleware; Context & Memory Management | *arXiv* | [Code](https://github.com/antins-labs/SearchOS) |
 | 2026.7 | [PCTD: Preference-Guided Counterfactual Task Decomposition for Agent Tool Retrieval](https://arxiv.org/abs/2607.15696) | Multi-Tool; Task Decomposition; Tool Retrieval | *arXiv* |  |
 | 2026.7 | [EvoGraph-R1: Self-Evolving Multimodal Knowledge Hypergraphs for Agentic Retrieval](https://arxiv.org/abs/2607.12764) | Multi-Modal; Structured Knowledge Navigation; Web Search | *CVPR 2026* |  |
